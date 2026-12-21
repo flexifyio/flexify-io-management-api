@@ -74,6 +74,9 @@ public class RunMigration {
 
         // Other
         settings.putNull("removeHeaders"); // or a list of header names
+        settings.put("storageClassMode", "DEFAULT"); // or PRESERVE, CUSTOM
+        settings.putNull("storageClass"); // for CUSTOM: a destination storage class such as "STANDARD_IA"
+        settings.put("skipTags", false); // or true to drop object tags
         settings.putNull("uploadTimestampMode"); // for Backblaze B2: ACTUAL, ORIGINAL or CUSTOM
         settings.putNull("uploadTimestampValue"); // for CUSTOM: a date such as "2026-01-01T00:00:00Z"
         settings.putNull("migrationReportLevel"); // or ALL, NOT_SKIPPED, FAILED, NONE

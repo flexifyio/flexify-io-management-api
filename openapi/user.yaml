@@ -2759,6 +2759,9 @@ components:
           type: boolean
           description: Skip migration if source and destination object hash match.
             N/A for DESTINATION conflict resolution
+        skipTags:
+          type: boolean
+          description: Do not migrate object tags
         slotsPerMapping:
           type:
           - integer
@@ -2767,6 +2770,23 @@ components:
           description: Number of slots of storage mapping (bucket)
           examples:
           - 1
+        storageClass:
+          type:
+          - string
+          - "null"
+          description: Destination storage class name (as accepted by the destination
+            provider) if storageClassMode is CUSTOM
+          examples:
+          - STANDARD_IA
+        storageClassMode:
+          type: string
+          description: Storage class of objects in destination
+          enum:
+          - DEFAULT
+          - PRESERVE
+          - CUSTOM
+          examples:
+          - DEFAULT
         strictConsistencyCheck:
           type: boolean
           description: Always calculate and compare checksums for the entire migration
@@ -3938,6 +3958,19 @@ components:
           - DROPBOX_TEAM
           examples:
           - S3
+        storageClasses:
+          type:
+          - array
+          - "null"
+          description: "Storage classes of the provider, null if the provider does\
+            \ not support storage classes"
+          examples:
+          - - STANDARD
+            - NEARLINE
+            - COLDLINE
+            - ARCHIVE
+          items:
+            type: string
         supportedOAuthProviders:
           type: array
           description: The list of OAuth providers that can be used with this storage
@@ -3969,6 +4002,14 @@ components:
         supportsStorageClasses:
           type: boolean
           description: Indicates that the provider supports storage classes
+        supportsTagging:
+          type: boolean
+          description: "Indicates that the provider supports object tags: stores tags\
+            \ sent on writes and supports the object tagging operations"
+        supportsTaggingCount:
+          type: boolean
+          description: Indicates that the provider returns the number of object tags
+            when an object is read
     SyncPipeline:
       type: object
       description: Replication pipeline

@@ -26,7 +26,7 @@ migration = {
         "dryRun": False,
 
         # Engines
-        "enginesSelectionMethod": "AUTO",  # or SHARED, EXISTING, DEPLOYMENT        
+        "enginesSelectionMethod": "AUTO",  # or SHARED, EXISTING, DEPLOYMENT
         "enginesLocation": None, # or {"cloudCode": "AWS", "region": "us-east-1", "netConfig": "flexify-direct"}
         "maxEngines": None,  # or a number
         "maxStreams": None,  # or a number
@@ -60,6 +60,9 @@ migration = {
 
         # Other
         "removeHeaders": None,  # or a list of header names
+        "storageClassMode": "DEFAULT",  # or PRESERVE, CUSTOM
+        "storageClass": None,  # for CUSTOM: a destination storage class such as "STANDARD_IA"
+        "skipTags": False,  # or True to drop object tags
         "uploadTimestampMode": None,  # for Backblaze B2: ACTUAL, ORIGINAL or CUSTOM
         "uploadTimestampValue": None,  # for CUSTOM: a date such as "2026-01-01T00:00:00Z"
         "migrationReportLevel": None,  # or ALL, NOT_SKIPPED, FAILED, NONE
