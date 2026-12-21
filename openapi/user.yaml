@@ -4532,6 +4532,10 @@ components:
             - ROLE_IMPERSONATOR
             - ROLE_BILLING
           uniqueItems: true
+        rolesBeyondPartner:
+          type: boolean
+          description: "Only for a user with a partner: the user has roles beyond\
+            \ the partner's, so there is no partner access to the user"
         settings:
           $ref: "#/components/schemas/UserSettings"
           description: User's settings
@@ -4799,9 +4803,10 @@ components:
       properties:
         allowPartnerManage:
           type: boolean
-          description: Indicates that the user allowed his or her partner to impersonate
-            and manage user's account. Null when not decided yet; null in an update
-            keeps the current value
+          description: "Whether the user allowed partner access: a partner admin may\
+            \ impersonate the user, create API tokens and password reset links, change\
+            \ the email. Null when not decided yet; null in an update keeps the current\
+            \ value"
         sendNews:
           type: boolean
           description: Indicates tha the user agreed to receive news and updates
