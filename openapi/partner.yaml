@@ -1138,7 +1138,7 @@ components:
           type: string
           description: Account Name
           examples:
-          - Personal Account
+          - Scarecrow The Wiz's Billing Account
         priceList:
           $ref: "#/components/schemas/PriceList"
           description: Price list (without prices)
@@ -1924,25 +1924,33 @@ components:
       description: User's profile
       properties:
         city:
-          type: string
+          type:
+          - string
+          - "null"
           description: City
           examples:
           - Munchkin Village
           pattern: "^[\\p{L}\\p{N}\\s\\-.',&()#\\/\\[\\]@+_]*$"
         company:
-          type: string
+          type:
+          - string
+          - "null"
           description: Company
           examples:
           - Wiz
           pattern: "^[\\p{L}\\p{N}\\s\\-.',&()#\\/\\[\\]@+_]*$"
         country:
-          type: string
+          type:
+          - string
+          - "null"
           description: Country
           examples:
           - Munchkin Country
           pattern: "^[\\p{L}\\p{N}\\s\\-.',&()#\\/\\[\\]@+_]*$"
         displayName:
-          type: string
+          type:
+          - string
+          - "null"
           description: Display name (usually first and last name)
           examples:
           - Scarecrow The Wiz
@@ -1954,23 +1962,31 @@ components:
           - scarecrow@wiz.oz
           pattern: "^[\\p{L}\\p{N}\\s\\-.',&()#\\/\\[\\]@+_]*$"
         phone:
-          type: string
+          type:
+          - string
+          - "null"
           description: Phone number
           examples:
           - "+1234567890"
           pattern: "^(?:[0-9\\+ ]{1,}\\(?[0-9]{3}\\)?[0-9\\- ]{4,12})?$"
         streetFirstLine:
-          type: string
+          type:
+          - string
+          - "null"
           description: Street address - first line
           examples:
           - Deadly Poppy Field
           pattern: "^[\\p{L}\\p{N}\\s\\-.',&()#\\/\\[\\]@+_]*$"
         streetSecondLine:
-          type: string
+          type:
+          - string
+          - "null"
           description: Street address - second line
           pattern: "^[\\p{L}\\p{N}\\s\\-.',&()#\\/\\[\\]@+_]*$"
         zip:
-          type: string
+          type:
+          - string
+          - "null"
           description: Zip code
           examples:
           - "17564"
@@ -2048,6 +2064,20 @@ components:
         registered:
           type: string
           format: date-time
+        roles:
+          type: array
+          items:
+            type: string
+            enum:
+            - ROLE_USER
+            - ROLE_ADMIN
+            - ROLE_ACTUATOR
+            - ROLE_DISTRIBUTOR
+            - ROLE_PARTNER_ADMIN
+            - ROLE_COMPANY_ADMIN
+            - ROLE_IMPERSONATOR
+            - ROLE_BILLING
+          uniqueItems: true
         serviceAccount:
           type: boolean
         storageAccountsCount:
