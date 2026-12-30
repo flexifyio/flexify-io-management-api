@@ -2,7 +2,7 @@ openapi: 3.1.0
 info:
   description: REST API for Flexify.IO Management Server
   title: Flexify.IO Management API
-  version: 2.26.0
+  version: 2.26.1
 servers:
 - url: https://api.flexify.io
 security:
