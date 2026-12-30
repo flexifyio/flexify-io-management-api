@@ -4,20 +4,20 @@ OpenAPI definitions of the [Flexify.IO](https://flexify.io/) Management Server R
 
 ## User API
 
-- [View with Redoc](https://redocly.github.io/redoc/?url=https://raw.githubusercontent.com/flexifyio/flexify-io-management-api/v2.26.0/openapi/user.yaml)
-- Download: [user.yaml](https://raw.githubusercontent.com/flexifyio/flexify-io-management-api/v2.26.0/openapi/user.yaml), [user.json](https://raw.githubusercontent.com/flexifyio/flexify-io-management-api/v2.26.0/openapi/user.json)
+- [View with Redoc](https://redocly.github.io/redoc/?url=https://raw.githubusercontent.com/flexifyio/flexify-io-management-api/v2.27.0/openapi/user.yaml)
+- Download: [user.yaml](https://raw.githubusercontent.com/flexifyio/flexify-io-management-api/v2.27.0/openapi/user.yaml), [user.json](https://raw.githubusercontent.com/flexifyio/flexify-io-management-api/v2.27.0/openapi/user.json)
 
 ## Partner API
 
-- [View with Redoc](https://redocly.github.io/redoc/?url=https://raw.githubusercontent.com/flexifyio/flexify-io-management-api/v2.26.0/openapi/partner.yaml)
-- Download: [partner.yaml](https://raw.githubusercontent.com/flexifyio/flexify-io-management-api/v2.26.0/openapi/partner.yaml), [partner.json](https://raw.githubusercontent.com/flexifyio/flexify-io-management-api/v2.26.0/openapi/partner.json)
+- [View with Redoc](https://redocly.github.io/redoc/?url=https://raw.githubusercontent.com/flexifyio/flexify-io-management-api/v2.27.0/openapi/partner.yaml)
+- Download: [partner.yaml](https://raw.githubusercontent.com/flexifyio/flexify-io-management-api/v2.27.0/openapi/partner.yaml), [partner.json](https://raw.githubusercontent.com/flexifyio/flexify-io-management-api/v2.27.0/openapi/partner.json)
 
 ## Company API
 
 Requires the Company Admin role.
 
-- [View with Redoc](https://redocly.github.io/redoc/?url=https://raw.githubusercontent.com/flexifyio/flexify-io-management-api/v2.26.0/openapi/company.yaml)
-- Download: [company.yaml](https://raw.githubusercontent.com/flexifyio/flexify-io-management-api/v2.26.0/openapi/company.yaml), [company.json](https://raw.githubusercontent.com/flexifyio/flexify-io-management-api/v2.26.0/openapi/company.json)
+- [View with Redoc](https://redocly.github.io/redoc/?url=https://raw.githubusercontent.com/flexifyio/flexify-io-management-api/v2.27.0/openapi/company.yaml)
+- Download: [company.yaml](https://raw.githubusercontent.com/flexifyio/flexify-io-management-api/v2.27.0/openapi/company.yaml), [company.json](https://raw.githubusercontent.com/flexifyio/flexify-io-management-api/v2.27.0/openapi/company.json)
 
 ## Interactive Swagger UI
 
@@ -26,7 +26,7 @@ with Docker:
 
 ```sh
 docker run --rm -p 8080:8080 \
-  -e SWAGGER_JSON_URL=https://raw.githubusercontent.com/flexifyio/flexify-io-management-api/v2.26.0/openapi/user.yaml \
+  -e SWAGGER_JSON_URL=https://raw.githubusercontent.com/flexifyio/flexify-io-management-api/v2.27.0/openapi/user.yaml \
   swaggerapi/swagger-ui
 ```
 
